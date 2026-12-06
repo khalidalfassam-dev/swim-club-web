@@ -1,0 +1,17 @@
+# dependencies
+node_modules
+
+# Next.js build output
+.next
+.next-export
+out
+next-env.d.ts
+*.tsbuildinfo
+
+# Vercel project link
+.vercel
+
+# local settings and secrets
+.claude
+.env*
+*.log
